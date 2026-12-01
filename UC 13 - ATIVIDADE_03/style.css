@@ -1,0 +1,69 @@
+
+/* Configurações gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Títulos */
+h1 {
+    color: #2e6044;
+    text-align: center;
+}
+
+h2 {
+    color: #b47732;
+    text-align: center;
+}
+
+/* Parágrafos */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Links */
+a {
+    color: #2e6044;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #b47732;
+    text-decoration: underline;
+}
+
+/* Menu de navegação */
+nav {
+    background-color: #2e6044;
+    padding: 15px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: #f2c078;
+}
+
+/* Lista de destinos */
+ul {
+    max-width: 300px;
+    margin: 20px auto;
+    padding: 20px 40px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+li {
+    padding: 8px;
+}

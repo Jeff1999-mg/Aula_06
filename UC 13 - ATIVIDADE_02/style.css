@@ -1,0 +1,21 @@
+
+/* Fundo rosa-claro na parte superior */
+#topo {
+    background-color: #f8dce5;
+}
+
+/* Destaque para a próxima data especial */
+.destaque {
+    background-color: #d9f2d9;
+    font-weight: bold;
+}
+
+/* Fundo diferente para os itens ímpares */
+li:nth-child(odd) {
+    background-color: #f0f0f0;
+}
+
+/* Fonte diferente para os títulos h1 e h2 */
+h1, h2 {
+    font-family: Georgia, serif;
+}

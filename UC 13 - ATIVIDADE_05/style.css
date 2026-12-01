@@ -1,0 +1,113 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F7F2FC;
+    color: #35204A;
+    line-height: 1.7;
+    padding: 30px;
+}
+
+/* Título principal */
+h1 {
+    background-color: #45216B;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px;
+    font-size: 38px;
+    border-radius: 12px 12px 0 0;
+}
+
+/* Subtítulo */
+h1 + h2 {
+    background-color: #E9DDF5;
+    color: #45216B;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 25px;
+    border-radius: 0 0 12px 12px;
+}
+
+/* Títulos das seções */
+h2 {
+    color: #45216B;
+    font-size: 25px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    border-left: 6px solid #9C3D10;
+    padding-left: 12px;
+}
+
+/* Parágrafos */
+p {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+/* Listas */
+ul {
+    background-color: #E9DDF5;
+    padding: 20px 20px 20px 45px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+/* Imagens */
+img {
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(53, 32, 74, 0.2);
+}
+
+/* Links */
+a {
+    color: #6B2E91;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #9C3D10;
+    text-decoration: underline;
+}
+
+/* Seção de contato */
+h2:last-of-type {
+    margin-top: 35px;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+        margin: 10px 0;
+    }
+}

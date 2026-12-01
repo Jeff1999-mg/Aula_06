@@ -1,0 +1,13 @@
+/* CSS */
+
+#cursos a {
+    color: blue;
+}
+
+#cursos .matricula {
+    color: green;
+}
+
+a.botao {
+    color: purple;
+}

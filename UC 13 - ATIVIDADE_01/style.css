@@ -1,0 +1,40 @@
+
+/* Variáveis de cores e fonte */
+:root {
+    --cor-primaria: #7c4a1e;
+    --cor-fundo: #fdf6ec;
+    --cor-texto: #333333;
+    --fonte-principal: Arial, sans-serif;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo do corpo */
+body {
+    font-family: var(--fonte-principal);
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--cor-primaria);
+    color: white;
+}
+
+/* Links do menu */
+header nav a {
+    color: white;
+    text-decoration: none;
+}
+
+header nav a:hover,
+header nav a:focus {
+    text-decoration: underline;
+}
